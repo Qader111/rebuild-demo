@@ -1,0 +1,5 @@
+.DS_Store
+
+# Local dev harness output — docs/ is the built site and IS committed.
+alex-hitchins-redesign/preview/*.html
+alex-hitchins-redesign/preview/global.css

@@ -1,0 +1,274 @@
+{
+  "_note": "Scraped 2026-08-12 from thealexhitchins.com + alexhitchins.store. slug = local image filename. uuid = the LIVE alexhitchins.store/shop/{uuid} checkout link (all verified HTTP 200). cover = original CDN source; for the two duplicated titles the cover art still lives under the old broken listing id.",
+  "products": [
+    {
+      "slug": "you-lost-everything",
+      "uuid": "f0edd289-4829-420b-986e-6852745654f0",
+      "price": "$9.99",
+      "title": "You Lost Everything. Now What?",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__6cd07085-da22-4793-ace1-49c7b43fb9c9__ad2fc297-e9b2-4cde-9d33-deee6157d8e0.webp"
+    },
+    {
+      "slug": "she-cheated",
+      "uuid": "fc33b08b-d7a8-4dbc-bd26-2af55da835db",
+      "price": "$9.99",
+      "title": "She Cheated. Now What?",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__96008596-5c70-4a27-8368-35374cec1c65__9043d399-29ff-4407-8a6d-96cdf31cb44f.webp"
+    },
+    {
+      "slug": "she-stopped-loving-you",
+      "uuid": "af0a8a95-9702-4e10-9e79-c5376c853959",
+      "price": "$9.99",
+      "title": "She Stopped Loving You. Now What?",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__af0a8a95-9702-4e10-9e79-c5376c853959__c68f949e-dceb-4d58-be8f-3d80fbf1353e.webp"
+    },
+    {
+      "slug": "jim-crow",
+      "uuid": "4afdd1b8-6193-4df6-9435-a9eef39e5c95",
+      "price": "$14.99",
+      "title": "The Jim Crow You Won't Let Go",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__4afdd1b8-6193-4df6-9435-a9eef39e5c95__f95fc579-bb24-453c-9968-3b6c19e1b4ac.webp"
+    },
+    {
+      "slug": "nobodys-coming",
+      "uuid": "6ed1d21f-7fba-4f25-b758-5bd55ca63a76",
+      "price": "$9.99",
+      "title": "Nobody's Coming To Save You",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__6ed1d21f-7fba-4f25-b758-5bd55ca63a76__920c3f3f-56f5-4a54-820e-9ac6e9e98032.webp"
+    },
+    {
+      "slug": "start-here",
+      "uuid": "9a1a1434-3351-46d4-9f95-49a1807bc04a",
+      "price": "$9.99",
+      "title": "Start Here",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__9a1a1434-3351-46d4-9f95-49a1807bc04a__6d9354b0-051d-4214-872f-634eba3a66f4.webp"
+    },
+    {
+      "slug": "five-laws",
+      "uuid": "13d09c2b-95b9-4184-9c2d-51290432cbbc",
+      "price": "$9.99",
+      "title": "The Five Laws That Build Better Adults",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__13d09c2b-95b9-4184-9c2d-51290432cbbc__d06d1459-8e38-4b8a-808e-262ee2a74f86.webp"
+    },
+    {
+      "slug": "builders-bundle",
+      "uuid": "ccf96c41-2ad2-4487-a093-55ebd2fc53c5",
+      "price": "$34.99",
+      "title": "The Builder's Bundle",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__ccf96c41-2ad2-4487-a093-55ebd2fc53c5__652dc406-04e8-49c7-9a24-fe7ea3039f92.webp"
+    },
+    {
+      "slug": "rebuild-blueprint",
+      "uuid": "a153d2d4-fed0-42ef-99a6-90156ff74cb7",
+      "price": "$0",
+      "title": "The Rebuild Blueprint",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__a153d2d4-fed0-42ef-99a6-90156ff74cb7__a04dd1cf-f526-45d6-8422-61b0296ee7d0.webp"
+    },
+    {
+      "slug": "5-mistakes",
+      "uuid": "3fca35e9-35ac-435e-87f9-58cf415fe99a",
+      "price": "$0",
+      "title": "5 Mistakes That Cost Men Respect",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__3fca35e9-35ac-435e-87f9-58cf415fe99a__370ed0dc-3e1e-4e88-917b-babc5d689ab0.webp"
+    },
+    {
+      "slug": "hold-the-line",
+      "uuid": "2cab3db7-73a9-4272-acb9-475d9c5b07f0",
+      "price": "$9.99",
+      "title": "Hold The Line",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__2cab3db7-73a9-4272-acb9-475d9c5b07f0__7d078deb-cc19-4bac-b07e-c1b0c10bb0b0.webp"
+    },
+    {
+      "slug": "read-the-room",
+      "uuid": "4ceac9aa-1c05-4fc5-9bf2-2db8f957d16b",
+      "price": "$9.99",
+      "title": "Read The Room",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__4ceac9aa-1c05-4fc5-9bf2-2db8f957d16b__a295b158-192d-45a2-af27-8b096577a9f3.webp"
+    },
+    {
+      "slug": "zero-tolerance",
+      "uuid": "0296d64c-6a2a-4b1e-b327-ba9a3f3e220f",
+      "price": "$9.99",
+      "title": "Zero Tolerance",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__0296d64c-6a2a-4b1e-b327-ba9a3f3e220f__5cd352ea-5924-43ac-858f-937242460329.webp"
+    },
+    {
+      "slug": "response-manual",
+      "uuid": "45ab9490-4c24-441d-9a76-ad4abf7fa3b0",
+      "price": "$9.99",
+      "title": "Response Manual",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__45ab9490-4c24-441d-9a76-ad4abf7fa3b0__dc1f9d8e-6dc3-4ce4-a94c-a759a738bbdc.webp"
+    },
+    {
+      "slug": "chosen-on-purpose",
+      "uuid": "89d0e9dd-4db7-46f6-bdb4-5b1eb1af1f42",
+      "price": "$9.99",
+      "title": "Chosen On Purpose",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__89d0e9dd-4db7-46f6-bdb4-5b1eb1af1f42__53b07402-8985-47e7-938e-d4794db84201.webp"
+    },
+    {
+      "slug": "standards-series",
+      "uuid": "a7437ec2-2c9f-4dfd-8b90-91900f1f8ad5",
+      "price": "$29.99",
+      "title": "The Complete Standards Series",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__a7437ec2-2c9f-4dfd-8b90-91900f1f8ad5__635cc2db-6f9a-40fd-9237-f97013f497bc.webp"
+    },
+    {
+      "slug": "no-benefit",
+      "uuid": "cde7e71a-f248-4e59-b96d-217d89104c90",
+      "price": "$9.99",
+      "title": "There Is No Benefit For A Man To Get Married... Prove Me Wrong",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__cde7e71a-f248-4e59-b96d-217d89104c90__f53d6728-5ad6-4ee8-ac3a-4b71f05812d4.webp"
+    },
+    {
+      "slug": "marry-smart",
+      "uuid": "e6ab4161-82b4-44c9-9672-4e4357b16069",
+      "price": "$9.99",
+      "title": "Marry Smart",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__e6ab4161-82b4-44c9-9672-4e4357b16069__6f18dc93-af79-47f4-81fc-a339a1a47a15.webp"
+    },
+    {
+      "slug": "after-commitment",
+      "uuid": "8798d3d4-0273-4d90-b0a5-77a44b9932af",
+      "price": "$9.99",
+      "title": "After Commitment",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__8798d3d4-0273-4d90-b0a5-77a44b9932af__f0b3fd77-4f23-44f6-a122-fe60b130b536.webp"
+    },
+    {
+      "slug": "before-commitment-bundle",
+      "uuid": "6b9b79aa-10b3-4401-a8fc-c9d338ea3b36",
+      "price": "$19.97",
+      "title": "The Reality Before Commitment: Complete Bundle",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__6b9b79aa-10b3-4401-a8fc-c9d338ea3b36__c827eb0d-078c-4c41-b050-2ef7c457df37.webp"
+    },
+    {
+      "slug": "before-you-ruin",
+      "uuid": "6d5fa4b6-66ef-4fa8-8284-3d6f2f0694e1",
+      "price": "$9.99",
+      "title": "Before You Ruin Something Good",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__6d5fa4b6-66ef-4fa8-8284-3d6f2f0694e1__7d577843-1455-4ebb-bc1f-f3cfc925fa95.webp"
+    },
+    {
+      "slug": "when-feelings-lie",
+      "uuid": "c3d156c3-abc2-4b6d-b1a7-5ab83a47b131",
+      "price": "$9.99",
+      "title": "When Feelings Lie",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__c3d156c3-abc2-4b6d-b1a7-5ab83a47b131__8df918b3-2df3-4933-9198-23dfa7a64a6b.webp"
+    },
+    {
+      "slug": "five-years-later",
+      "uuid": "ad90a618-1a0a-4ed7-9b75-896a64ba6fa4",
+      "price": "$9.99",
+      "title": "Five Years Later",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__ad90a618-1a0a-4ed7-9b75-896a64ba6fa4__1630d3c5-a001-4c75-b583-2b7a4dde6fb2.webp"
+    },
+    {
+      "slug": "decisions-bundle",
+      "uuid": "7dc986ef-f77e-4070-b548-365c30928a95",
+      "price": "$19.99",
+      "title": "The Decisions You Can't Undo Series",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__7dc986ef-f77e-4070-b548-365c30928a95__1e52d05b-04cf-4189-a65c-ea2f83250443.webp"
+    },
+    {
+      "slug": "actually-looking-for",
+      "uuid": "b4f8a7a2-d41a-4c81-a6ee-ddf425b267a3",
+      "price": "$9.99",
+      "title": "What He's Actually Looking For",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__b4f8a7a2-d41a-4c81-a6ee-ddf425b267a3__b123f187-c91c-460b-a62b-7462d401fa43.webp"
+    },
+    {
+      "slug": "makes-him-stay",
+      "uuid": "57318aae-bd4d-4cda-b05c-bdd2dae6025b",
+      "price": "$9.99",
+      "title": "What Makes Him Stay",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__57318aae-bd4d-4cda-b05c-bdd2dae6025b__1f3ee1f5-0a6e-4d56-9254-d299b443f28f.webp"
+    },
+    {
+      "slug": "wants-to-build",
+      "uuid": "26936a7b-222b-4c7a-bf79-aeab7f2e61a6",
+      "price": "$9.99",
+      "title": "What He Wants To Build With You",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__26936a7b-222b-4c7a-bf79-aeab7f2e61a6__5716cfd9-05fd-4234-b557-0bea0cbf0709.webp"
+    },
+    {
+      "slug": "not-telling-you-bundle",
+      "uuid": "c051d9eb-231a-4b3b-a6be-31683bdc7f24",
+      "price": "$19.97",
+      "title": "The Complete What He's Not Telling You Series",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__c051d9eb-231a-4b3b-a6be-31683bdc7f24__4bcddea7-f5ff-4378-a678-6810d74baa53.webp"
+    },
+    {
+      "slug": "broken-before-you-rise",
+      "uuid": "db2da0ba-49ab-43fa-a756-8b98defc8726",
+      "price": "$9.99",
+      "title": "Broken Before You Rise",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__db2da0ba-49ab-43fa-a756-8b98defc8726__be34cc2f-4d16-43ff-bb52-3502dbcf7887.webp"
+    },
+    {
+      "slug": "rewired-man",
+      "uuid": "eb90881d-baa0-4cd6-bedc-f3d70d960590",
+      "price": "$9.99",
+      "title": "Rewired Man",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__eb90881d-baa0-4cd6-bedc-f3d70d960590__98065f09-a376-4c45-bf9e-aa4aa17530e8.webp"
+    },
+    {
+      "slug": "fatherless-generation",
+      "uuid": "ccce6b75-ea2c-4f46-895a-31bcab578490",
+      "price": "$9.99",
+      "title": "The Fatherless Generation",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__ccce6b75-ea2c-4f46-895a-31bcab578490__5d9b9789-ac6d-4b8c-a6e7-1865f700b4e0.webp"
+    },
+    {
+      "slug": "masculine-resurrection",
+      "uuid": "3aae6654-8915-4405-8988-79d0ca62a5a8",
+      "price": "$9.99",
+      "title": "The Masculine Resurrection",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__3aae6654-8915-4405-8988-79d0ca62a5a8__81c830ab-237f-4cd7-9a37-bcacd018a7b6.webp"
+    },
+    {
+      "slug": "man-you-were-made",
+      "uuid": "600ca11e-b12d-47d4-806a-21c51fee21fe",
+      "price": "$9.99",
+      "title": "The Man You Were Made To Be",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__600ca11e-b12d-47d4-806a-21c51fee21fe__16c9a157-64ae-47f5-a99d-e8526d0bc99c.webp"
+    },
+    {
+      "slug": "invisible-chain-bundle",
+      "uuid": "75835fa4-2caf-4949-a960-b9eb08462ea0",
+      "price": "$29.97",
+      "title": "The Invisible Chain Series: Complete 5-Book Bundle",
+      "cover": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/generated-images__store__product-image__75835fa4-2caf-4949-a960-b9eb08462ea0__de637314-d933-4a0e-b050-a31078a1ee81.webp"
+    }
+  ],
+  "photos": [
+    {
+      "slug": "hero-after-divorce",
+      "url": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/e8610df8-9e0d-4bd6-8efa-8bd6d4605d34__website__77f05ac0-46ee-4712-9f2c-79b5df730b02__hero__5b3273f0-96c0-472c-b869-3a5f69b62e8b__5788f482-cd18-4bbb-bedf-3d23ed1a151f__013c7abf-57bb-4ce6-a3bd-47165f30237d.jpg"
+    },
+    {
+      "slug": "hero-c7345303",
+      "url": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/5457ea83-f619-4acf-9e6b-ed40574f9ff4__website__77f05ac0-46ee-4712-9f2c-79b5df730b02__hero__c7345303-65b9-4415-819d-0b61b11dd789__f88c9439-62ca-4e6e-a85e-861667f23169__e12f174f-39bb-483c-a062-e2776f2c0367.jpg"
+    },
+    {
+      "slug": "hero-1cb01b23",
+      "url": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/4d260a0f-d7bb-4dc7-9e4b-2091e832b5aa__website__77f05ac0-46ee-4712-9f2c-79b5df730b02__hero__1cb01b23-8753-414a-9115-49c2fc711030__62f6fe75-d78a-4c48-83fa-808e106dbb79__6363dd6c-e0a8-482b-bbb1-4a4dd1a1722d.jpg"
+    },
+    {
+      "slug": "hero-library",
+      "url": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/6dcd5e39-3927-469c-a153-fec6c515f516__website__77f05ac0-46ee-4712-9f2c-79b5df730b02__hero__homepage__fd81fd58-01db-4fd5-a345-49c215b26bb0__3781ec3c-95b2-474b-b187-1ce6c1dfbfa0.jpg"
+    },
+    {
+      "slug": "hero-homepage-alt",
+      "url": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/referenced_images/c65dc487-340f-4c0e-8755-ab9dfa431418__website__77f05ac0-46ee-4712-9f2c-79b5df730b02__hero__homepage__711819af-07a6-4849-82d6-f9a4c3b765b6__5b18a380-d509-4ff7-a514-027a162be47c.webp"
+    },
+    {
+      "slug": "portrait-alex",
+      "url": "https://cdn.beacons.ai/user_content/HhW6HJKh5Pd7zCp58tumu8Htto53/profile_alexhitchins.png"
+    }
+  ],
+  "_broken_listings": {
+    "note": "These UUIDs are linked from the CURRENT live Library page and return HTTP 500. Do not use them. Verified 2026-08-12.",
+    "6cd07085-da22-4793-ace1-49c7b43fb9c9": "You Lost Everything. Now What? \u2014 use f0edd289-\u2026 instead",
+    "96008596-5c70-4a27-8368-35374cec1c65": "She Cheated. Now What? \u2014 use fc33b08b-\u2026 instead"
+  }
+}
